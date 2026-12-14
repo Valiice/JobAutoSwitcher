@@ -1,5 +1,7 @@
 # JobAutoSwitcher
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/ew5cWjupx6)
+
 **JobAutoSwitcher** is a Dalamud plugin for *Final Fantasy XIV* that solves the annoyance of the "Class/Job is different" error in the Duty Finder.
 
 If you queue for a duty as one job, switch to another (e.g., to craft, gather, or play a different role) while waiting, and then click **Commence** when the duty pops, the game normally blocks you with this error:
