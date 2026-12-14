@@ -34,5 +34,11 @@ If you queue for a duty as one job, switch to another (e.g., to craft, gather, o
 * **Switching:** Interfaces directly with the `RaptureGearsetModule` to equip gearsets by ID, ensuring reliability regardless of gearset names.
 * **Safety:** Uses `AddonLifecycle` hooks to ensure stability across game updates.
 
+## Help and support
+
+Questions, bug reports and ideas are welcome on Discord: [join Vali's Plugins](https://discord.gg/ew5cWjupx6).
+
+The plugin is free and stays free. If you want to say thanks, you can [buy me a coffee on Ko-fi](https://ko-fi.com/valiice). A donation is only a thank-you and buys nothing extra.
+
 ## License
 Distributed under the GNU Affero General Public License v3.0 (AGPL-3.0). See `LICENSE` for more information.
